@@ -1,10 +1,24 @@
 Here's an edited summary of the commit log for the master branch. It doesn't include small changes or changes to test cases.
 
-
 h2. Changes since last tagged version (v2.3.2)
 
-* Conditionally use utf8 in span regex pattern. Closes #53.
+* None yet.
 
+h2. Changes in v2.4.0 (from 2.3.2)
+
+* Conditionally use utf8 in span regex pattern. Closes #53.
+* Small code cleanups
+* Convert \n to @<br/>@ inside table rows.
+* Added HTML comment block handling.
+* Adds basic Redcloth-style definition list support.
+* Add ability to customise footnote refs and anchors.
+* Add https protocol to linkrefs.
+* Add unicode support for linkref urls.
+* Added redcloth style list continuation.
+* Loosen recognition of notedefs and notelists.
+* Better recognition of lists adjoined to previous text.
+* Bugfix: allow apostrophe between ) and a word character.
+* Allow notelist refs to be customised.
 
 h2. Changes in v2.3.2 (from 2.3)
 
