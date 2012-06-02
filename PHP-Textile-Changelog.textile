@@ -2,7 +2,9 @@ Here's an edited summary of the commit log for the master branch. It doesn't inc
 
 h2. Changes since last tagged version (v2.4.0)
 
-* None yet.
+* Add @sftp@, @callto@, @tel@ and @file@ schemes to the URI whitelist in unrestricted mode.
+* Support international format @tel@ URIs via linkrefs (link aliases.)
+* Extend linkrefs to all available URI schemes in unrestricted mode.
 
 h2. Changes in v2.4.0 (from 2.3.2)
 
