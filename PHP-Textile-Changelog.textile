@@ -8,6 +8,7 @@ h2. Changes since last tagged version (v2.4.0)
 * Reverted looser matching of list-like structures as it introduced problems in block-level elements that
   can legitimately have literals or other non-lists in them that are similar to textile's lists.
   See issue #65 for some examples.
+* Fixed #61 which caused strong numeric strings at the start of a line to be turned into lists. 
 
 h2. Changes in v2.4.0 (from 2.3.2)
 
@@ -15,13 +16,14 @@ h2. Changes in v2.4.0 (from 2.3.2)
 * Small code cleanups
 * Convert \n to @<br/>@ inside table rows.
 * Added HTML comment block handling.
+* Added ability to control the start attribute and continuation of ordered lists.
 * Adds basic Redcloth-style definition list support.
 * Add ability to customise footnote refs and anchors.
 * Add https protocol to linkrefs.
 * Add unicode support for linkref urls.
 * Added redcloth style list continuation.
 * Loosen recognition of notedefs and notelists.
-* Better recognition of lists adjoined to previous text.
+* Better recognition of lists adjoined to previous text. (This was reverted in 2.4.1 as it caused issues inside block elements like bc. or bq.)
 * Bugfix: allow apostrophe between ) and a word character.
 * Allow notelist refs to be customised.
 
