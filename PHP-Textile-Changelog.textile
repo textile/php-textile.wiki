@@ -2,13 +2,17 @@ Here's an edited summary of the commit log for the master branch. It doesn't inc
 
 h2. Changes since last tagged version (v2.4.0)
 
+h2. Changes in v2.4.1 (from 2.4.0)
+
 * Add @sftp@, @callto@, @tel@ and @file@ schemes to the URI whitelist in unrestricted mode.
 * Support international format @tel@ URIs via linkrefs (link aliases.)
 * Extend linkrefs to all available URI schemes in unrestricted mode.
 * Reverted looser matching of list-like structures as it introduced problems in block-level elements that
   can legitimately have literals or other non-lists in them that are similar to textile's lists.
   See issue #65 for some examples.
-* Fixed #61 which caused strong numeric strings at the start of a line to be turned into lists. 
+* Fixed #61 which caused strong numeric strings at the start of a line to be turned into lists.
+* Reverted auto-breaking in table cells as it introduced #71 (breaking lists within table cells).
+* Fixed #67 which ran textile within table cells through the glyph routine twice.
 
 h2. Changes in v2.4.0 (from 2.3.2)
 
