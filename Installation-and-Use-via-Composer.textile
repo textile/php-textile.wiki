@@ -1,0 +1,24 @@
+To install and use textile via the "composer PHP package manager":https://getcomposer.org just take these steps...
+
+If you don't already have one, create the file @composer.json@ in the root of your new project that is going to use textile.
+
+Add the following to the composer.json file...
+
+bc. {
+    "require": {
+        "netcarver/textile": "2.4.*@dev"
+    }
+}
+
+Install composer (if it isn't already installed)...
+
+bc. curl -s https://getcomposer.org/installer | php
+php composer.phar install
+
+Now you can use textile directly in your project. Here's an example of how...
+
+bc. <?php
+require 'vendor/autoload.php';
+$textile = new Textile;
+$output = $textile->TextileThis('h1. Hello World!');
+print $output . "\n";
