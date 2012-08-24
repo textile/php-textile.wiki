@@ -1,6 +1,8 @@
 Here's an edited summary of the commit log for the master branch. It doesn't include small changes or changes to test cases.
 
-h2. Changes since last tagged version (v2.4.0)
+h2. Changes since last tagged version (v2.4.1)
+
+* Added the composer.json file to allow installation via the composer PHP package manager.
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
