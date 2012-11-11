@@ -4,7 +4,7 @@ h2. Changes since last tagged version (v2.4.1)
 
 * Added the composer.json file to allow installation via the "composer PHP package manager":https://getcomposer.org/.
 * Fix for PCRE without support for named groups via `@(?<group>)@` syntax.
-* Small regex improvements (#81 and #83.)
+* Small regex improvements (issues #81 and #83.)
 * Allow pre-encoded '>' and '<' as alignments.
 * Self-referencing links can now be combined with link aliases: @"$":alias1@
 
