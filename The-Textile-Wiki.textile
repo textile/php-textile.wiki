@@ -1,0 +1,7 @@
+h3. Quick Start
+
+| Looking for textile documentation or a sandpit? | Try "TxStyle":http://txstyle.org. |
+| Want to ask a question about textile? | Drop into *#textile* on _freenode.net_ or try "webchat":http://webchat.freenode.net/?channels=#textile. |
+| Found a technical problem with textile? | Please open an issue "here":https://github.com/netcarver/textile/issues?sort=updated&state=open. |
+| Want to install textile using composer? | We have instructions "for that":https://github.com/netcarver/textile/wiki/Installation-via-Composer. |
+| Want to know what's changed recently? | The "PHP-Textile changelog":https://github.com/netcarver/textile/wiki/PHP-Textile-Changelog is for you. |

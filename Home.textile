@@ -1,7 +1,0 @@
-Welcome to the textile wiki!
-
-For *textile documentation* or a *live sandpit* try "TxStyle":http://txstyle.org. 
-
-In the wiki we have...
-* instructions for textile installation "using composer":https://github.com/netcarver/textile/wiki/Installation-via-Composer 
-* the "PHP-Textile changelog":https://github.com/netcarver/textile/wiki/PHP-Textile-Changelog
