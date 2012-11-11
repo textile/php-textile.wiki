@@ -1,12 +1,14 @@
 Here's an edited summary of the commit log for the master branch. It doesn't include small changes or changes to test cases.
 
-h2. Changes since last tagged version (v2.4.1)
+h2. Changes in "dev branch":https://github.com/netcarver/textile/compare/dev (from v2.4.1)
 
 * Added the composer.json file to allow installation via the "composer PHP package manager":https://getcomposer.org/.
 * regex improvements (issues #78, #81 and #83.)
 * Allow pre-encoded '>' and '<' as alignments.
-* Self-referencing links can now be combined with link aliases: @"$":alias1@
-* Fix memory leak and performance degradation when calling same Textile object multiple times. 
+* Self-referencing links can now be combined with link aliases. eg. @"$":alias1@ is now possible.
+* Fix memory leak and performance degradation when calling same Textile object multiple times.
+* Do not double-encode @+@ in urls.
+* Removed legacy SVN lines.
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
