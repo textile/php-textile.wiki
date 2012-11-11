@@ -1,6 +1,6 @@
 Here's an edited summary of the commit log for the master branch. It doesn't include small changes or changes to test cases.
 
-h2. Changes in "dev branch":https://github.com/netcarver/textile/compare/dev (from v2.4.1)
+h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev (from v2.4.1)
 
 * Added the composer.json file to allow installation via the "composer PHP package manager":https://getcomposer.org/.
 * regex improvements (issues #78, #81 and #83.)
