@@ -11,6 +11,7 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Remove legacy SVN lines and old Textpattern integration code.
 * Refactored code, removing deprecated methods.
 * Fix undefined variable in Redcloth-style definition lists.
+* Improvements to image handling.
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
