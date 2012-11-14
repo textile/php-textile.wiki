@@ -16,6 +16,7 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Change parse tokens to further prevent glyphs from matching them internally. 
 * Extend recognition of dimension sign to more complex cases (eg. @-0.5 x -.1 x +100@ => <span>-0.5 × -.1 × +100</span>, @1'x1' = 1ft[^2^]@ => 1'x1'=1ft[^2^], @Use a 2"x4"x4' spar@ => Use a 2"x4"x4' spar.)
 * Improve handling of textile within table cells without leading or trailing spaces (eg. @|"$":https://github.com"|_Here we are_|==code==|@ etc.)
+* Improve handling of lists within table cells. Closes "#79":https://github.com/netcarver/textile/issues/79
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
