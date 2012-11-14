@@ -12,7 +12,8 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Refactored code, removing deprecated methods.
 * Fix undefined variable in Redcloth-style definition lists.
 * Improvements to image handling (closes "#69":https://github.com/netcarver/textile/issues/69).
-* Extend recognition of dimension sign to more complex cases like @1'x1' = 1ft[^2^]@ => 1'x1'=1ft[^2^] or @0.5 X .1@ => 0.5 x .1 (NB. doesn't yet handle primes and double primes)
+* Extend recognition of dimension sign to more complex cases (eg. @-0.5 x -.1 x 100@ => -0.5 x -.1 x 100) and support prime/double prime (@1'x1' = 1ft[^2^]@ => 1'x1'=1ft[^2^], @Use a 2"x4"x4' spar@ => Use a 2"x4"x4' spar.)
+* Change parse tokens to further prevent glyphs from matching them internally. 
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
