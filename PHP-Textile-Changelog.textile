@@ -23,6 +23,7 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 ** @10 x -€ 110,00@ => %10 × -€ 110,00% (this available only if unicode support is included in your regex implementation)
 * Improve handling of textile within table cells without leading or trailing spaces (eg. @|"$":https://github.com"|_Here we are_|==code==|@ etc.)
 * Improve handling of lists within table cells. (closes "#79":https://github.com/netcarver/textile/issues/79)
+* Allow mixed nested lists (Already supported in Redcloth).
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
