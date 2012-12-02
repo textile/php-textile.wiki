@@ -20,8 +20,6 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Improve handling of lists within table cells. (closes "#79":https://github.com/netcarver/textile/issues/79)
 * Allow mixed nested lists (Already supported in Redcloth).
 * Improve detection of open quotes in situations like @["(Berk.) Hilton"]@ (where the open quote was previously was incorrectly detected encoded.)
-* Order attributes alphabetically within generated HTML tags. This allows testing verses the fixtures in "jgarder/redcloth-parslet":https://github.com/jgarber/redcloth-parslet/tree/master/spec/examples. 
-* Introduces helper classes @TextileBag@ and @TextileTag@. In this release _TextileTag_ is used to generate image and link tags; more tags will be migrated to it in later releases.
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
