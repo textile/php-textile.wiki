@@ -7,7 +7,7 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Allow pre-encoded '>' and '<' as alignments.
 * Self-referencing links can now be combined with link aliases. eg. @"$":alias1@ is now possible.
 * Fix memory leak and performance degradation when calling same Textile object multiple times.
-* Do not double-encode @+@ in urls.
+* Do not double-encode @+@ or @%@ in urls.
 * Remove legacy SVN lines and old Textpattern integration methods.
 * Refactored code, removing deprecated methods.
 * Fix undefined variable in Redcloth-style definition lists.
