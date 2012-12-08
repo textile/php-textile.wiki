@@ -1,4 +1,3 @@
-
 The next release of textile (v2.5) is going to see some major changes to the codebase and a few minor additions to its abilities to handle text. The changes outlined here are not yet committed to the dev branch of "netcaver/textile":/netcarver/textile but I want to post about this in advance so developers can get a feel for what will be changing and see if it impacts them (to track what is already committed to the dev branch for v2.5 you check the "changelog":/netcarver/textile/wiki/PHP-Textile-Changelog.)
 
 To facilitate textile’s uptake in other projects & to make it plain easier to read, I'm moving the code towards "PSR-2":https://github.com/php-fig/fig-standards/tree/master/accepted compatibility. I will be adopting PSR-2 for textile because...
@@ -27,7 +26,7 @@ h2. Still using PHP4?
 
 I thought not, but I have to cover this anyway; next up is PSR-2's requirement for explicit visibility on all properties and methods. As textile comes from a PHP4 heritage it has never had these; everything is public -- even the things that shouldn't be. Most methods and properties are about to become protected or private. So, even if you are running PHP5+, this change to textile will bite if...
 
-* you are calling any methods other than the @constructor@ method, @TextileThis()@ and @TextileRestricted()@
+* you are calling any methods other than the @constructor@ method, @textileThis()@ and @textileRestricted()@
 * you are accessing any of the class properties.
 
 h2. Summary & Feedback
