@@ -1,3 +1,7 @@
+h3. News
+
+From v2.5, the netcarver/textile codebase will be changing. Although this probably won't impact you, there is a small chance that it may. "Find out if it will...":/netcarver/textile/wiki/Upcoming-Changes-In-Textile-v2.5
+
 h3. Quick Start
 
 | Looking for textile documentation or a sandpit? | Try "TxStyle":http://txstyle.org. |
