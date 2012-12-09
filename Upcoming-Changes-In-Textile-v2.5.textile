@@ -1,5 +1,7 @@
 The next release of textile (v2.5) is going to see some major changes to the codebase and a few minor additions to its abilities to handle text. The changes outlined here are not yet committed to the dev branch of "netcaver/textile":/netcarver/textile but I want to post about this in advance so developers can get a feel for what will be changing and see if it impacts them (to track what is already committed to the dev branch for v2.5 you check the "changelog":/netcarver/textile/wiki/PHP-Textile-Changelog.)
 
+To preview the current state of the code talked about here, please see the "'nr' branch":/netcarver/textile/blob/nr/classTextile.php.
+
 To facilitate textile’s uptake in other projects & to make it plain easier to read, I'm moving the code towards "PSR-2":https://github.com/php-fig/fig-standards/tree/master/accepted compatibility. I will be adopting PSR-2 for textile because...
 
 * textile has used no coding standard to date and has had many contributors who have used different styles. The code reflects this and it needs some sanity restored to it.
