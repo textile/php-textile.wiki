@@ -22,6 +22,7 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Improve detection of open quotes in situations like @["(Berk.) Hilton"]@ (where the open quote was previously was incorrectly detected encoded.)
 * Fix a problem with links followed by ':', ';' or '?' like @Do you like "cheese":/cheese?@ where the '?' becomes part of the href rather than a '?' at the end of the sentence. This happens on platforms where PCRE has unicode support.
 * Removal of leading \t from generated paragraphs & better indentation of generated lists in the HTML (closes "#90":https://github.com/netcarver/textile/issues/90.)
+* New method @textileEncode()@. This is preferred to calling @textileThis()@ with the $encode flag.
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
