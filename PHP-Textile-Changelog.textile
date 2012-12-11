@@ -1,6 +1,6 @@
 Here's an edited summary of the commit log for the master branch. It doesn't include small changes or changes to test cases.
 
-h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev (from v2.4.1)
+h2. Changes in the "2.5 branch":https://github.com/netcarver/textile/compare/2.5 (from v2.4.1)
 
 * Add composer.json to allow installation via the "composer PHP package manager":https://getcomposer.org/.
 * Regex improvements (issues "#78":https://github.com/netcarver/textile/issues/78, "#81":https://github.com/netcarver/textile/issues/81 and "#83":https://github.com/netcarver/textile/issues/83.)
@@ -23,6 +23,7 @@ h2. Changes in the "dev branch":https://github.com/netcarver/textile/compare/dev
 * Fix a problem with links followed by ':', ';' or '?' like @Do you like "cheese":/cheese?@ where the '?' becomes part of the href rather than a '?' at the end of the sentence. This happens on platforms where PCRE has unicode support.
 * Removal of leading \t from generated paragraphs & better indentation of generated lists in the HTML (closes "#90":https://github.com/netcarver/textile/issues/90.)
 * New method @textileEncode()@. This is preferred to calling @textileThis()@ with the $encode flag.
+* More.
 
 h2. Changes in v2.4.1 (from 2.4.0)
 
