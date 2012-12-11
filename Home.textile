@@ -1,11 +1,12 @@
-h3. News
-
-From v2.5, the netcarver/textile codebase will be changing. Although this probably won't impact you, there is a small chance that it may. "Find out if it will...":/netcarver/textile/wiki/Upcoming-Changes-In-Textile-v2.5
-
 h3. Quick Start
 
 | Looking for textile documentation or a sandpit? | Try "TxStyle":http://txstyle.org. |
 | Want to ask a question about textile? | Drop into *#textile* on _freenode.net_ or try "webchat":http://webchat.freenode.net/?channels=#textile. |
 | Found a technical problem with textile? | Please open an issue "here":https://github.com/netcarver/textile/issues?sort=updated&state=open. |
-| Want to install textile using composer? | We have instructions "for that":https://github.com/netcarver/textile/wiki/Installation-via-Composer. |
-| Want to know what's changed recently? | The "PHP-Textile changelog":https://github.com/netcarver/textile/wiki/PHP-Textile-Changelog is for you. |
+| Want to know what's changed recently? | For changes in the 2.5 branch, check "here":/netcarver/textile/tree/2.5/CHANGELOG.textile. Changes in the master branch are "here":/netcarver/textile/tree/master/CHANGELOG.textile. |
+
+h3. News
+
+| 2012-12-11 | Version 3.5.0rc1 is now available in the "master":/netcarver/textile/tree/master branch. This branch is PSR-0/1/2 compliant to the best of my knowledge. |
+| 2012-12-11 | Version 2.5.0rc1 is now available in the "2.5":/netcarver/textile/tree/2.5 branch |
+| 2012-12-08 | From v2.5, the netcarver/textile codebase will be changing. Although this probably won't impact you, there is a small chance that it may. "Find out if it will...":/netcarver/textile/wiki/Upcoming-Changes-In-Textile-v2.5 |
