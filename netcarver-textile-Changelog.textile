@@ -1,0 +1,2 @@
+As there are two parallel release branches of netcarver/textile (the _2.5_ & _master_ branches) each has its own changelog. For changes in the 2.5 branch, check "here":/netcarver/textile/tree/2.5/CHANGELOG.textile. Changes in the master branch are "here":/netcarver/textile/tree/master/CHANGELOG.textile.
+
