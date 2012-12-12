@@ -1,4 +1,4 @@
-The v2.5 release has some major changes to the codebase and a few minor additions to its abilities to handle text. The changes outlined here are now committed to the 2.5 branch of "netcaver/textile":/netcarver/textile. Here is a summary of what changed over the pre v2.5 code.
+The v2.5 release has some major changes to the codebase and a few minor additions to its abilities to handle text. The changes outlined here are now committed to the 2.5 & master branches of "netcaver/textile":/netcarver/textile. Here is a summary of what changed over the pre v2.5 code.
 
 To facilitate textile's uptake in other projects & to make it plain easier to read, I moved the code towards "PSR-2":https://github.com/php-fig/fig-standards/tree/master/accepted compatibility. I have adopted PSR-2 for textile because...
 
