@@ -7,6 +7,7 @@ h3. Quick Start
 
 h3. News
 
+| 2012-12-12 | Version 3.5.0 and 2.5.0 now available. |
 | 2012-12-11 | Version 3.5.0rc1 is now available in the "master":/netcarver/textile/tree/master branch. This branch is PSR-0/1/2 compliant to the best of my knowledge. |
 | 2012-12-11 | Version 2.5.0rc1 is now available in the "2.5":/netcarver/textile/tree/2.5 branch |
 | 2012-12-08 | From v2.5, the netcarver/textile codebase will be changing. Although this probably won't impact you, there is a small chance that it may. "Find out if it will...":/netcarver/textile/wiki/Upcoming-Changes-In-Textile-v2.5 |
