@@ -5,6 +5,10 @@ h3. Quick Start
 | Found a technical problem with textile? | Please open an issue "here":https://github.com/textile/php-textile/issues?sort=updated&state=open. |
 | Want to know what's changed recently? | For changes in the 2.5 branch, check "here":/textile/php-textile/tree/2.5/CHANGELOG.textile. Changes in the master branch are "here":/textile/php-textile/tree/master/CHANGELOG.textile. |
 
+h3. Build Status
+
+| *Master* ... "!https://travis-ci.org/textile/php-textile.png?branch=master!":https://travis-ci.org/textile/php-textile | *2.5* ... "!https://travis-ci.org/textile/php-textile.png?branch=2.5!":https://travis-ci.org/textile/php-textile |
+
 h3. News
 
 | 2013-10-22 | Migrated repository from netcarver/textile to *textile/php-textile* meaning it is now owned by the textile organisation. _The repo at netcarver/textile is now a fork of the root repository at textile/php-textile_. |
