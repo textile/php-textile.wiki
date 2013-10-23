@@ -5,9 +5,12 @@ h3. Quick Start
 | Found a technical problem with textile? | Please open an issue "here":https://github.com/textile/php-textile/issues?sort=updated&state=open. |
 | Want to know what's changed recently? | For changes in the 2.5 branch, check "here":/textile/php-textile/tree/2.5/CHANGELOG.textile. Changes in the master branch are "here":/textile/php-textile/tree/master/CHANGELOG.textile. |
 
-h3. Build Status
+h3. Branches
 
-| *Master* ... "!https://travis-ci.org/textile/php-textile.png?branch=master!":https://travis-ci.org/textile/php-textile | *2.5* ... "!https://travis-ci.org/textile/php-textile.png?branch=2.5!":https://travis-ci.org/textile/php-textile |
+|^=. "master":https://github.com/textile/php-textile/tree/master | Has a multi-file, namespaced, "PSR-0/1/2":https://github.com/php-fig/fig-standards/tree/master/accepted compliant version of textile. Releases from master are tagged v3.5.x
+"!https://travis-ci.org/textile/php-textile.png?branch=master!":https://travis-ci.org/textile/php-textile |^=. _Requires PHP5.3+_ |
+|^=. "2.5":https://github.com/textile/php-textile/tree/2.5 | Holds a single-file version of textile representing the v2.5.x releases. It is *not* PSR-0 compliant but attempts to follow PSR-1 and PSR-2 in other respects.
+"!https://travis-ci.org/textile/php-textile.png?branch=2.5!":https://travis-ci.org/textile/php-textile |^=. _Requires PHP5.0+_ |
 
 h3. News
 
