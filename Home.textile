@@ -1,3 +1,5 @@
+*Textile* is a lightweight markup language that takes (almost) plaintext and converts it into well formed HTML.
+
 h3. Quick Start
 
 | Looking for textile documentation or a sandpit? | Try "TxStyle":http://txstyle.org. |
