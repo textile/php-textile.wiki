@@ -14,10 +14,10 @@ h3. Branches
 
 h3. News
 
-| 2013-10-25 | New releases: "v3.5.2":/textile/php-textile/tree/v3.5.2 and "v2.5.2":/textile/php-textile/tree/v2.5.2 now available. Check the changelog in each branch for what's changed. |
+| 2013-10-25 | New releases: "v3.5.2":/textile/php-textile/releases/tag/v3.5.2 and "v2.5.2":/textile/php-textile/releases/tag/v2.5.2 now available. |
 | 2013-10-22 | Migrated repository from netcarver/textile to *textile/php-textile* meaning it is now owned by the textile organisation. _The repo at netcarver/textile is now a fork of the root repository at textile/php-textile_. |
-| 2013-01-01 | New releases: "v3.5.1(Multi-file PSR0/1/2)":/textile/php-textile/tree/v3.5.1 and "v2.5.1(Single file, not PSR-1)":/textile/php-textile/tree/v2.5.1 now available. Check the changelog in each branch for what's changed. |
-| 2012-12-12 | New releases: "v3.5.0":/textile/php-textile/tree/v3.5.0 (PSR-0/1/2) and "v2.5.0":/textile/php-textile/tree/v2.5.0 (legacy) now available. |
+| 2013-01-01 | New releases: "v3.5.1(Multi-file PSR0/1/2)":/textile/php-textile/releases/tag/v3.5.1 and "v2.5.1(Single file, not PSR-1)":/textile/php-textile/releases/tag/v2.5.1 now available. |
+| 2012-12-12 | New releases: "v3.5.0":/textile/php-textile/releases/tag/v3.5.0 (PSR-0/1/2) and "v2.5.0":/textile/php-textile/releases/tag/v2.5.0 (legacy) now available. |
 | 2012-12-11 | Version 3.5.0rc1 is now available in the "master":/textile/php-textile/tree/master branch. This branch is PSR-0/1/2 compliant to the best of my knowledge. |
 | 2012-12-11 | Version 2.5.0rc1 is now available in the "2.5":/textile/php-textile/tree/2.5 branch |
 | 2012-12-08 | From v2.5, the codebase will be changing. Although this probably won't impact you, there is a small chance that it may. "Find out if it will...":/textile/php-textile/wiki/Changes-In-Textile-v2.5 |
