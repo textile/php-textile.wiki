@@ -1,2 +1,0 @@
-As there are two parallel release branches of textile/php-textile (the _2.5_ & _master_ branches) each has its own changelog. For changes in the 2.5 branch, check "here":/textile/php-textile/tree/2.5/CHANGELOG.textile. Changes in the master branch are "here":/textile/php-textile/tree/master/CHANGELOG.textile.
-
