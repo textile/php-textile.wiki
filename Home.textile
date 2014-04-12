@@ -1,11 +1,11 @@
-*Textile* is a lightweight markup language that takes (almost) plaintext and converts it into well formed HTML.
+PHP-Textile is a Textile markup language parser written in PHP. Textile takes lightweight markup language that takes human-readable plaintext and converts it into well formed HTML.
 
 h3. Quick Start
 
-| Looking for textile documentation or a sandpit? | Try "TxStyle":http://txstyle.org. |
-| Want to ask a question about textile? | Drop into *#textile* on _freenode.net_ or try "webchat":http://webchat.freenode.net/?channels=#textile. |
-| Found a technical problem with textile? | Please open an issue "here":https://github.com/textile/php-textile/issues?sort=updated&state=open. |
-| Want to know what's changed recently? | For changes in the 2.5 branch, check "here":/textile/php-textile/tree/2.5/CHANGELOG.textile. Changes in the master branch are "here":/textile/php-textile/tree/master/CHANGELOG.textile. |
+| Looking for Textile markup language documentation or a sandpit? | Try "TxStyle":http://txstyle.org. |
+| Want to ask a question about PHP-Textile? | Drop into *#textile* on _freenode.net_ or try "webchat":http://webchat.freenode.net/?channels=#textile. |
+| Found a technical problem with PHP-Textile? | Please open an issue "here":https://github.com/textile/php-textile/issues?sort=updated&state=open. |
+| Want to know what's changed recently? | See "releases":https://github.com/textile/php-textile/releases. |
 
 h3. Branches
 
