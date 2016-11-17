@@ -15,6 +15,7 @@ h3. Branches
 h3. News
 
 | 2016-11-17 | Preparing new release "v3.6.0" |
+| 2014-01-02 | New release: "v3.5.5":/textile/php-textile/releases/tag/v3.5.5 now available. |
 | 2013-11-06 | The 2.5 branch is feature frozen and will only receive security updates from this point on. All new development is now concentrated in the master branch. |
 | 2013-11-05 | New releases: "v3.5.4":/textile/php-textile/releases/tag/v3.5.4 and "v2.5.4":/textile/php-textile/releases/tag/v2.5.4 now available. |
 | 2013-10-30 | New releases: "v3.5.3":/textile/php-textile/releases/tag/v3.5.3 and "v2.5.3":/textile/php-textile/releases/tag/v2.5.3 now available. |
