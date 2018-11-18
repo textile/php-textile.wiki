@@ -14,7 +14,7 @@ h3. Branches
 
 h3. News
 
-| 2018-11-18 | New release: "v3.5.6":/textile/php-textile/releases/tag/v3.5.6 (legacy) now available. |
+| 2018-11-18 | New releases: "v2.5.5":/textile/php-textile/releases/tag/v2.5.5 and "v3.5.6":/textile/php-textile/releases/tag/v3.5.6 (legacy) now available. |
 | 2018-10-21 | New release: "v3.6.1":/textile/php-textile/releases/tag/v3.6.1 now available. |
 | 2016-11-17 | New release: "v3.6.0":/textile/php-textile/releases/tag/v3.6.0 now available. |
 | 2014-01-02 | New release: "v3.5.5":/textile/php-textile/releases/tag/v3.5.5 now available. |
