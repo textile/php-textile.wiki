@@ -2,7 +2,7 @@ PHP-Textile is a Textile markup language parser written in PHP. Textile takes li
 
 h3. Quick Start
 
-| Looking for Textile markup language documentation or a sandpit? | Please see "$":https://textile-lang.com. |
+| Looking for Textile markup language documentation or a sandpit? | Please see "our official documentation website":https://textile-lang.com. |
 | Want to ask a question about PHP-Textile? | Drop into *#textile* on _freenode.net_ or try "webchat":http://webchat.freenode.net/?channels=#textile. |
 | Found a technical problem with PHP-Textile? | Please open an issue "here":https://github.com/textile/php-textile/issues?sort=updated&state=open. |
 | Want to know what's changed recently? | See "releases":https://github.com/textile/php-textile/releases. |
