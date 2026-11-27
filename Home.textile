@@ -2,15 +2,14 @@ PHP-Textile is a Textile markup language parser written in PHP. Textile takes li
 
 h3. Quick Start
 
-| Looking for Textile markup language documentation or a sandpit? | Please see "our official documentation website":https://textile-lang.com. |
-| Want to ask a question about PHP-Textile? | Drop into *#textile* on _freenode.net_ or try "webchat":http://webchat.freenode.net/?channels=#textile. |
+| Looking for Textile markup language documentation or a sandpit? | Please see "Textile markup's documentation website":https://textile-lang.com. |
 | Found a technical problem with PHP-Textile? | Please open an issue "here":https://github.com/textile/php-textile/issues?sort=updated&state=open. |
 | Want to know what's changed recently? | See "releases":https://github.com/textile/php-textile/releases. |
 
 h3. Branches
 
-|^=. "master":https://github.com/textile/php-textile/tree/master | Has a multi-file, namespaced, "PSR-0/1/2":https://github.com/php-fig/fig-standards/tree/master/accepted compliant version of PHP-Textile. Releases from master are tagged v3.x.y "!https://travis-ci.org/textile/php-textile.png?branch=master!":https://travis-ci.org/textile/php-textile |^=. _Requires PHP5.3+_ |
-|^=. "2.5":https://github.com/textile/php-textile/tree/2.5 | Holds a deprecated and feature-frozen, single-file version of PHP-Textile representing the v2.5.x releases. It is *not* PSR-0 compliant, but attempts to follow PSR-1 and PSR-2 in other respects. "!https://travis-ci.org/textile/php-textile.png?branch=2.5!":https://travis-ci.org/textile/php-textile |^=. _Requires PHP5.0+_ |
+|^=. "master":https://github.com/textile/php-textile/tree/master | Has a multi-file, namespaced, "PSR-0/1/2":https://github.com/php-fig/fig-standards/tree/master/accepted compliant version of PHP-Textile. |^=. _Requires PHP5.3+_ |
+|^=. "2.5":https://github.com/textile/php-textile/tree/2.5 | Holds a deprecated and feature-frozen, single-file version of PHP-Textile representing the v2.5.x releases. It is *not* PSR-0 compliant, but attempts to follow PSR-1 and PSR-2 in other respects. |^=. _Requires PHP5.0+_ |
 
 h3. News
 
